@@ -1,7 +1,7 @@
 
 # Olá, sou Anderson Malta! 👋
 
-### Desenvolvedor Full-stack | Técnico em Desenvolvimento de Sistemas
+### Desenvolvedor Full-stack Júnior | Técnico em Desenvolvimento de Sistemas
 
 📍 Rio Grande, RS — Brasil
 
@@ -41,6 +41,13 @@ Atualmente, busco minha primeira oportunidade profissional na área de tecnologi
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![Aiven](https://img.shields.io/badge/Aiven-FF3554?style=for-the-badge&logo=aiven&logoColor=white)
+
+### Testes e automação
+
+![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Supertest](https://img.shields.io/badge/Supertest-333333?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ### Engenharia de software
 
